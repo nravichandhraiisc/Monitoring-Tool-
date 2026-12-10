@@ -1,0 +1,9 @@
+# never commit unencrypted files or data
+*.xlsx
+*.xls
+*.csv
+*.json
+*.pdf
+*.bak
+*private*
+*full*
